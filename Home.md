@@ -1,0 +1,58 @@
+# DevTools++
+
+An alternative source and network workspace inside Chrome DevTools for debugging,
+reverse engineering, and inspecting web pages.
+
+I built it because Chromium's DevTools was missing features I'd wanted for a while,
+starting with exporting files detected through source maps. I've tried to keep the
+familiar DevTools behavior first, then add new features and quality-of-life improvements.
+
+![DevTools++ reconstructing a simulated shop's ProductCard.tsx from a source map, open in the editor](https://raw.githubusercontent.com/stugmi/DevToolsPP/main/docs/images/files-editor.png)
+
+## Features
+
+- Source inspection
+  - [ZIP and TAR exports](https://github.com/stugmi/DevToolsPP/wiki/Exporting-files-and-requests)
+    - Source-mapped and raw files, folders, domains, or whole captures
+  - [Source filter](https://github.com/stugmi/DevToolsPP/wiki/Capture-and-filtering#filter-and-group-files) with include/exclude rules and grouping by domain or file type
+  - [Monaco code editor](https://github.com/stugmi/DevToolsPP/wiki/Editor-and-keyboard-shortcuts)
+    - Basic code completion, go to definition, and find references
+    - Syntax highlighting and [configurable formatting](https://github.com/stugmi/DevToolsPP/wiki/Settings#code-formatting)
+    - Minimap navigation and [editor options](https://github.com/stugmi/DevToolsPP/wiki/Settings#editor-monaco) in Settings
+  - [Search across all captured files](https://github.com/stugmi/DevToolsPP/wiki/Editor-and-keyboard-shortcuts#editing-and-search)
+- [Network request inspection](https://github.com/stugmi/DevToolsPP/wiki/Network-requests)
+  - [Filtering](https://github.com/stugmi/DevToolsPP/wiki/Network-requests#filters), sorting, and request timestamps
+  - Headers, payloads, responses, cookies, and timing details
+    - Source and parsed body views, sandboxed previews, and a [hex viewer](https://github.com/stugmi/DevToolsPP/wiki/Network-requests#detail-views) with a data inspector
+  - [Copy as](https://github.com/stugmi/DevToolsPP/wiki/Network-requests#copy-as-code) Python (requests or httpx), browser/Node.js fetch, PowerShell, or cURL
+    - Copy or export multiple selected requests
+    - [Preferred replay format, line width, and embedded JSON style](https://github.com/stugmi/DevToolsPP/wiki/Settings#network) in Settings
+  - [Initiator](https://github.com/stugmi/DevToolsPP/wiki/Network-requests#initiator) call stacks with source navigation
+- Workspace customization
+  - Dockable panels and [alternative themes](https://github.com/stugmi/DevToolsPP/wiki/Settings#color-theme)
+  - VS Code-style command palette and [searchable settings](https://github.com/stugmi/DevToolsPP/wiki/Settings)
+
+## Install
+
+1. Download and unzip [the latest build](https://github.com/stugmi/DevToolsPP/releases/download/latest/devtools-plus-plus.zip).
+2. Open `chrome://extensions` and enable **Developer mode**.
+3. Click **Load unpacked** and select the extracted folder.
+
+To build from source, see [development](https://github.com/stugmi/DevToolsPP/wiki/Development).
+
+## Quick start
+
+1. Open DevTools on the page you want to inspect and select **DevTools++**.
+2. Reload the page if its scripts loaded before the panel was open.
+3. Select a file or request to inspect it, then use **Export All** to save the capture.
+
+## Documentation
+
+- [Capture and filtering](https://github.com/stugmi/DevToolsPP/wiki/Capture-and-filtering)
+- [Exporting files and requests](https://github.com/stugmi/DevToolsPP/wiki/Exporting-files-and-requests)
+- [Editor and keyboard shortcuts](https://github.com/stugmi/DevToolsPP/wiki/Editor-and-keyboard-shortcuts)
+- [Network requests](https://github.com/stugmi/DevToolsPP/wiki/Network-requests)
+- [Settings](https://github.com/stugmi/DevToolsPP/wiki/Settings)
+- [Development](https://github.com/stugmi/DevToolsPP/wiki/Development)
+- [How it works](https://github.com/stugmi/DevToolsPP/wiki/How-it-works)
+- [Changelog](https://github.com/stugmi/DevToolsPP/wiki/Changelog)
